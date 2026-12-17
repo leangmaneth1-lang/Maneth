@@ -7,5 +7,5 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Building-Real%20Projects-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Learning-System%20Design-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Learning NewTech%20Design-orange?style=for-the-badge" />
 </p>
